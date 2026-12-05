@@ -13,7 +13,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Bheesham Shastri** (`@bheesham057`).
+Hi, I'm **Bheesham Kumar** (`@bheesham057`).
 
 - 💼 **Role:** Front-End & Back-End Developer · Hardware Integration (Arduino UNO / ESP32) · Student · Freelancer · Content Creator · Private Teacher
 - 🔨 **Currently building:** **CyberAlert**, a hardware + software cybersecurity project
